@@ -12,3 +12,36 @@ docker run --rm --network none -v "$PWD/build:/out" -v "$PWD/packaging:/scripts:
 ```
 
 Install the downloaded .deb with apt or the noarch RPM with your distribution's package manager after reviewing the source and comparing checksums. These standalone artifacts are unsigned. For local testing, use a temporary container. Run `tempo-tables chess e5 e4 e7` and expect draw, win in that order. Run `man tempo-tables` for the batch format.
+
+## Signed Debian feed
+
+For Debian 12 with Python 3.11, curl, GnuPG and CA certificates installed. This independent repository publishes an architecture-independent package. The signing key is scoped to this feed. Check the fingerprint before adding the source. Stop if it does not match.
+
+```sh
+(
+set -eu
+base=https://poyeshsoftware.github.io/tempo-tables/apt/
+key=$(mktemp)
+trap 'rm -f "$key"' EXIT
+curl -fsSL "${base}tempo.gpg" -o "$key"
+test "$(gpg --show-keys --with-colons "$key" | awk -F: '/^fpr:/{print $10;exit}')" = 482C4C0B564A883731BA0E36EF94CA03807A9132
+sudo install -Dm644 "$key" /etc/apt/keyrings/tempo.gpg
+echo "deb [signed-by=/etc/apt/keyrings/tempo.gpg] $base ./" | sudo tee /etc/apt/sources.list.d/tempo-tables.list
+sudo apt-get update
+sudo apt-get install tempo-tables
+tempo-tables chess e5 e4 e7
+)
+```
+
+Expected result is a draw when White starts and a win for White when Black starts. To undo, remove the package with apt, then remove the tempo-tables.list and tempo.gpg files above. Run apt-get update again.
+
+## Containers and RPMs
+
+[Docker Hub](https://hub.docker.com/r/payamprivate/tempo-tables) offers ARM64 and AMD64. The image runs as UID 65534. No inbound port, writable volume or network is required. Pass a CSV on stdin to process an entire list without mounting your working directory.
+
+```sh
+docker run --rm --network none --read-only payamprivate/tempo-tables:1.0.0 chess e5 e4 e7
+docker run --rm --network none --read-only -i payamprivate/tempo-tables:1.0.0 batch < examples/races.csv
+```
+
+For reproducible runs replace the version tag with `@sha256:20e8b22693ac08ed61697ace1131611852f3a25d73d3a0667415ce48c69ebe30` after the image name. For Tumbleweed see the [source and build logs](https://build.opensuse.org/package/show/home:poyeshsoftware/tempo-tables) and the [noarch packages](https://download.opensuse.org/repositories/home:/poyeshsoftware/openSUSE_Tumbleweed/noarch/). This is a personal build project. Check the source before trusting any third-party RPM repository.
