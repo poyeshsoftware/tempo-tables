@@ -1,0 +1,19 @@
+Package: tempo-tables
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Poyesh Software <poyeshsoftware@gmail.com>
+Installed-Size: 7183
+Depends: python3 (>= 3.10)
+Filename: ./tempo-tables_1.0.0-1_all.deb
+Size: 4075572
+MD5sum: a07673c435708653f6a13ed6253994a8
+SHA1: c7fd53a894803edf3a96fe31ab894bde351b15ac
+SHA256: d5cfb0d9a1d46bc9bb17cd4f128fb88e44eb89017ffc4f8f681fce69ab75099a
+Section: games
+Priority: optional
+Homepage: https://github.com/poyeshsoftware/tempo-tables
+Description: offline bear-off races and chess pawn ending tables
+ Compare move order in two independent backgammon home boards or solve
+ three-piece king-and-pawn endings. Includes a CSV batch interface,
+ JSON results and worked examples. All calculations run locally.
+
