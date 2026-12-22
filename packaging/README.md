@@ -45,3 +45,13 @@ docker run --rm --network none --read-only -i payamprivate/tempo-tables:1.0.0 ba
 ```
 
 For reproducible runs replace the version tag with `@sha256:20e8b22693ac08ed61697ace1131611852f3a25d73d3a0667415ce48c69ebe30` after the image name. For Tumbleweed see the [source and build logs](https://build.opensuse.org/package/show/home:poyeshsoftware/tempo-tables) and the [noarch packages](https://download.opensuse.org/repositories/home:/poyeshsoftware/openSUSE_Tumbleweed/noarch/). This is a personal build project. Check the source before trusting any third-party RPM repository.
+
+## Fedora downloads
+
+The personal Open Build Service project publishes separate repositories for [Fedora 44](https://download.opensuse.org/repositories/home:/poyeshsoftware/Fedora_44/noarch/) and [Fedora 45](https://download.opensuse.org/repositories/home:/poyeshsoftware/Fedora_45/noarch/). Select the noarch RPM for your release. Check the [project and signing keys](https://build.opensuse.org/project/show/home:poyeshsoftware) before trusting a package. Once you trust the project key, verify the downloaded RPM with `rpm -K` and install the local file with DNF. No COPR subscription is needed.
+
+After installation, run `tempo-tables race 3,0,0,0,0,0 3,0,0,0,0,0`. The two probabilities should be approximately 0.8611 and 0.1389. Both refer to the first board. The order of play decides ties.
+
+## Ubuntu 24.04
+
+Follow [the Noble build](https://launchpad.net/~poyeshsoftware/+archive/ubuntu/tempo-tables/+build/34744314) and check the [personal archive package list](https://launchpad.net/~poyeshsoftware/+archive/ubuntu/tempo-tables/+packages) for a published binary before adding the PPA. Use only one package source for Tempo Tables to keep upgrades predictable.

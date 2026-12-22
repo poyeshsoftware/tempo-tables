@@ -61,3 +61,19 @@ assert counts[True,0] == 27254 and counts[True,1] == 55462
 | Wins mislabeled draws | 775 |
 
 The training script checks every ONNX prediction against scikit-learn and requires the maximum probability difference to be below 0.000001. See metrics.json for raw counts split by turn. Rebuild with the commands in the [project guide](../README.md). Code, generated data and model are MIT licensed. No signup or hosted inference is needed.
+
+## Reusing the benchmark through OpenML
+
+[OpenML dataset 48589](https://www.openml.org/d/48589) contains the same rows as the compressed CSV. To preserve the paired-file test split with scikit-learn, select the two held-out files explicitly. The ARFF target is categorical. Convert it before comparing predictions with integer labels.
+
+```python
+from sklearn.datasets import fetch_openml
+data = fetch_openml(data_id=48589, as_frame=True)
+X, y = data.data, data.target.astype(int)
+holdout = X["pawn_file"].isin([2, 5])
+assert holdout.sum() == 82716
+print(y[~holdout].value_counts())
+print(y[holdout].value_counts())
+```
+
+This downloads a public dataset and caches it locally. Keep both mirror files in the holdout during model selection. Use the other six files for any tuning.
