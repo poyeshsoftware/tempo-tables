@@ -1,0 +1,27 @@
+.TH TEMPO-TABLES 1 "December 2026" "1.0.0"
+.SH NAME
+tempo-tables \- compare move order in backgammon races and pawn endings
+.SH SYNOPSIS
+.B tempo-tables race
+.I a b
+.br
+.B tempo-tables chess
+.I white-king pawn black-king
+.br
+.B tempo-tables batch
+.SH DESCRIPTION
+All results are JSON on standard output. No network access is required.
+For a race give six comma-separated counts per player starting on the one-point.
+The total for each side must be between 1 and 15.
+Both probabilities refer to A, assuming independent fair rolls and play minimizing
+each player's mean finishing time. The difference is the equal-time probability.
+The chess command uses algebraic squares and a white pawn moving toward rank 8.
+A win is for White under perfect play without history or the fifty-move rule.
+Batch accepts a CSV on stdin with header a,b and quoted board fields.
+.SH EXAMPLES
+.nf
+tempo-tables race 3,0,0,0,0,0 3,0,0,0,0,0
+tempo-tables chess e5 e4 e7
+.fi
+.SH EXIT STATUS
+0 on success and 2 for invalid input. A malformed batch can emit partial results.

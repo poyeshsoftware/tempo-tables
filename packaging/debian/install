@@ -1,0 +1,3 @@
+packaging/tempo-tables usr/bin
+tempo.py usr/share/tempo-tables
+site/*.bin usr/share/tempo-tables/site

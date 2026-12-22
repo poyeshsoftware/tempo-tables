@@ -1,0 +1,16 @@
+Source: tempo-tables
+Section: games
+Priority: optional
+Maintainer: Poyesh Software <poyeshsoftware@gmail.com>
+Build-Depends: debhelper-compat (= 13), python3 (>= 3.10)
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/poyeshsoftware/tempo-tables
+
+Package: tempo-tables
+Architecture: all
+Depends: ${misc:Depends}, python3 (>= 3.10)
+Description: offline bear-off races and chess pawn ending tables
+ Compare move order in two independent backgammon home boards or solve
+ three-piece king-and-pawn endings. Includes a CSV batch interface,
+ JSON results and worked examples. All calculations run locally.

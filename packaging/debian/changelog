@@ -1,0 +1,5 @@
+tempo-tables (1.0.0-1) unstable; urgency=medium
+
+  * Initial standalone release with validated race and ending tables.
+
+ -- Poyesh Software <poyeshsoftware@gmail.com>  Tue, 22 Dec 2026 10:00:00 +0000

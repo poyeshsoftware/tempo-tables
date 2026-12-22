@@ -81,3 +81,7 @@ The [machine learning exercise](benchmark/README.md) holds out two entire pawn f
 ## Provenance
 
 Poyesh Software develops the two linked games. All positions are synthetic, with no imported matches or personal data. AI assistance was used for implementation and documentation. The repository includes reproducible generators, independent move checks and error counts. Report a suspected error with the six counts or three squares, side to move, version and expected result.
+
+## Classroom and Linux editions
+
+[Open the interactive probability notebook](https://poyeshsoftware.github.io/tempo-tables/notebook.html) to vary the number of finishing rolls. It downloads the marimo runtime from a CDN. For a local class, run `marimo edit examples/tempo_lab.py` with the development dependencies installed. See [Linux packaging](packaging/README.md) for standalone command-line builds.
