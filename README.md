@@ -85,3 +85,9 @@ Poyesh Software develops the two linked games. All positions are synthetic, with
 ## Classroom and Linux editions
 
 [Open the interactive probability notebook](https://poyeshsoftware.github.io/tempo-tables/notebook.html) to vary the number of finishing rolls. It downloads the marimo runtime from a CDN. For a local class, run `marimo edit examples/tempo_lab.py` with the development dependencies installed. See [Linux packaging](packaging/README.md) for standalone command-line builds.
+
+## Classroom investigation
+
+[Open the paired-board notebook in Colab](https://colab.research.google.com/github/poyeshsoftware/tempo-tables/blob/main/examples/tempo.ipynb) or download [the Jupyter version](examples/tempo.ipynb). Run the cells in order on a CPU. Only the standard library is required. Compare 163,328 boards where either side can move legally, then use exact fractions to explain the first player's advantage in a three-checker race.
+
+For reproducible research cite the [version 1.0.0 dataset on Zenodo](https://doi.org/10.5281/zenodo.25526647). The notebook pins the input file and verifies its SHA-256 digest before analysis.
