@@ -1,0 +1,82 @@
+{
+  "features": [
+    "pawn_file",
+    "pawn_rank",
+    "white_file",
+    "white_rank",
+    "black_file",
+    "black_rank",
+    "black_moves",
+    "kings_distance",
+    "white_to_pawn",
+    "black_to_pawn",
+    "white_to_goal",
+    "black_to_goal",
+    "rook_pawn"
+  ],
+  "training": {
+    "n": 248636,
+    "accuracy": 0.9861765794173007,
+    "balanced_accuracy": 0.9843868976203396,
+    "brier": 0.009308936074376106,
+    "confusion": [
+      [
+        79837,
+        1697
+      ],
+      [
+        1740,
+        165362
+      ]
+    ]
+  },
+  "held_out": {
+    "n": 82716,
+    "accuracy": 0.9793752115672905,
+    "balanced_accuracy": 0.9759331726442109,
+    "brier": 0.013576124794781208,
+    "confusion": [
+      [
+        26323,
+        931
+      ],
+      [
+        775,
+        54687
+      ]
+    ]
+  },
+  "always_win_accuracy": 0.6705111465738188,
+  "white_moves": {
+    "n": 40692,
+    "accuracy": 0.9767276123070874,
+    "balanced_accuracy": 0.966227902448606,
+    "brier": 0.014882378280162811,
+    "confusion": [
+      [
+        8847,
+        497
+      ],
+      [
+        450,
+        30898
+      ]
+    ]
+  },
+  "black_moves": {
+    "n": 42024,
+    "accuracy": 0.9819388920616791,
+    "balanced_accuracy": 0.9811450398435461,
+    "brier": 0.012311275117099285,
+    "confusion": [
+      [
+        17476,
+        434
+      ],
+      [
+        325,
+        23789
+      ]
+    ]
+  }
+}
