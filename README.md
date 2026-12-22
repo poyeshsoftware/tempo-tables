@@ -91,3 +91,5 @@ Poyesh Software develops the two linked games. All positions are synthetic, with
 [Open the paired-board notebook in Colab](https://colab.research.google.com/github/poyeshsoftware/tempo-tables/blob/main/examples/tempo.ipynb) or download [the Jupyter version](examples/tempo.ipynb). Run the cells in order on a CPU. Only the standard library is required. Compare 163,328 boards where either side can move legally, then use exact fractions to explain the first player's advantage in a three-checker race.
 
 For reproducible research cite the [version 1.0.0 dataset on Zenodo](https://doi.org/10.5281/zenodo.25526647). The notebook pins the input file and verifies its SHA-256 digest before analysis.
+
+For C++17 applications, [Tempo Race](cpp/) computes finish probabilities directly from histograms. Includes Conan and vcpkg recipes, a numerical reference test and examples.

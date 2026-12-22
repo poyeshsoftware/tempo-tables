@@ -1,0 +1,7 @@
+{
+  "name": "tempo-race",
+  "version": "1.0.0",
+  "description": "First-mover effects for independent discrete finish times",
+  "homepage": "https://github.com/poyeshsoftware/tempo-tables",
+  "license": "MIT"
+}

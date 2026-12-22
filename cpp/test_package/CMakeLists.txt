@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.15)
+project(consumer LANGUAGES CXX)
+find_package(tempo-race CONFIG REQUIRED)
+add_executable(check check.cpp)
+target_compile_features(check PRIVATE cxx_std_17)
+target_link_libraries(check PRIVATE tempo-race::tempo-race)
