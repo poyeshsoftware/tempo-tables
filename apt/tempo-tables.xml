@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Poyesh Software</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Poyesh Software</Company_Name>
+    <Company_WebSite_URL>https://github.com/poyeshsoftware</Company_WebSite_URL>
+    <Contact_Info>
+      <Contact_Email>poyeshsoftware@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Support_Email>poyeshsoftware@gmail.com</Support_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Tempo Tables</Program_Name>
+    <Program_Version>1.0.0-1</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>22</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Linux</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Debian package with offline endgame tables and command line manual.</Program_Change_Info>
+    <Program_Specific_Category>Education</Program_Specific_Category>
+    <Program_Category_Class>Education::Teaching &amp; Training Tools</Program_Category_Class>
+    <Program_System_Requirements>Debian 12, Python 3.10+</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>4075572</File_Size_Bytes>
+      <File_Size_K>3980</File_Size_K>
+      <File_Size_MB>3.89</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>chess,backgammon,offline,probability,endgames</Keywords>
+      <Char_Desc_45>Offline chess and bear-off tables</Char_Desc_45>
+      <Char_Desc_80>Compare chess pawn endings and backgammon races offline.</Char_Desc_80>
+      <Char_Desc_250>Compare who moves first in a chess pawn ending or a backgammon race. Includes CSV input and JSON results.</Char_Desc_250>
+      <Char_Desc_450>Keep the pieces fixed and change the player to move. Explore king-and-pawn positions and backgammon races without contact. Includes a local command, worked examples and batch output.</Char_Desc_450>
+      <Char_Desc_2000>Place the white king on e5, its pawn on e4 and the black king on e7. Changing the side to move changes the result. Tempo Tables provides a command-line tool to check these endgames and to compare two bear-off positions in a backgammon race without contact. Use CSV for several positions and JSON to check a lesson or build a chart. The tables are included in the Debian package. The tool works offline with Python 3.10 or later. Documentation and commands are in English. MIT licence.</Char_Desc_2000>
+    </English>
+    <German>
+      <Keywords>Schach,Backgammon,Endspiel,Unterricht,Wahrscheinlichkeit</Keywords>
+      <Char_Desc_45>Schach und Backgammon offline</Char_Desc_45>
+      <Char_Desc_80>Endspiele im Schach und Backgammonrennen offline vergleichen.</Char_Desc_80>
+      <Char_Desc_250>Wer ist in derselben Stellung am Zug? Vergleichen Sie beide Fälle. Endspiele im Schach und Rennen im Backgammon offline untersuchen.</Char_Desc_250>
+      <Char_Desc_450>Wie wirkt sich der erste Zug aus? Tempo Tables vergleicht einfache Bauernendspiele und kontaktlose Backgammonrennen. Die Tabellen sind im Debian-Paket enthalten. Für die Stapelverarbeitung stehen CSV und JSON zur Verfügung.</Char_Desc_450>
+      <Char_Desc_2000>Mit Tempo Tables lässt sich untersuchen, wann es von Vorteil ist, den ersten Zug zu haben. Stellen Sie den weißen König auf e5, den weißen Bauern auf e4 und den schwarzen König auf e7. Ist Weiß am Zug, hält Schwarz remis. Muss Schwarz zuerst ziehen, kann Weiß gewinnen. Die Stellung bleibt dabei gleich. Auch für einfache Backgammonrennen kann man den Startspieler wechseln. Für jede Seite gibt man die Zahl der Steine auf den sechs Punkten im Heimfeld an. Die Ergebnisse beziehen sich auf Rennen ohne Kontakt. Für eigene Analysen stehen Beispieldateien und ein Kommandozeilenprogramm für Python ab Version 3.10 zur Verfügung. Die Tabellen sind im Debian-Paket enthalten. Oberfläche und Dokumentation sind auf Englisch. MIT-Lizenz.</Char_Desc_2000>
+    </German>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://poyeshsoftware.github.io/tempo-tables/</Application_Info_URL>
+      <Application_XML_File_URL>https://poyeshsoftware.github.io/tempo-tables/apt/tempo-tables.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://poyeshsoftware.github.io/tempo-tables/apt/tempo-tables_1.0.0-1_all.deb</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>MIT. Preserve the copyright and permission notices.</Distribution_Permissions>
+    <EULA>MIT License
+
+Copyright (c) 2026 payamprivate
+Copyright (c) 2026 Poyesh Software
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
